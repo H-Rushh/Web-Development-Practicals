@@ -1,0 +1,214 @@
+:root {
+  --paper: #f7f3ea;
+  --ink: #1f2a37;
+  --teal: #1d6b6b;
+  --teal-dark: #164f4f;
+  --gold: #f2c879;
+  --muted: #5b6470;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: Georgia, serif; }
+h2 { font-size: 2rem; margin-top: 0; }
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  border-bottom: 3px solid var(--teal);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 40px;
+}
+
+header img { height: 48px; display: block; }
+
+nav a {
+  color: var(--ink);
+  text-decoration: none;
+  margin-left: 18px;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+nav a:hover { color: var(--teal); border-bottom-color: var(--teal); }
+
+.hero { position: relative; margin: 0; }
+
+.hero img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-text {
+  position: absolute;
+  inset: 0;
+  background: rgba(31, 42, 55, 0.6);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 10%;
+}
+
+.hero-text h1 { font-size: 2.4rem; margin: 0 0 10px; max-width: 700px; }
+
+.banner {
+  display: inline-block;
+  width: fit-content;
+  background: var(--gold);
+  color: var(--ink);
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.button {
+  display: inline-block;
+  width: fit-content;
+  margin-top: 14px;
+  background: var(--teal);
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 4px;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover { background: var(--teal-dark); }
+
+main { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+
+section { margin-bottom: 56px; }
+
+.welcome { border-left: 6px solid var(--teal); padding-left: 20px; }
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.course-box {
+  background: #fff;
+  border: 2px solid var(--teal);
+  border-radius: 6px;
+  padding: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.course-box img { display: block; margin-bottom: 10px; }
+.course-box h3 { margin: 0 0 6px; color: var(--teal); }
+.course-box.selected { background: #e6f2f2; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+figure {
+  margin: 0;
+  background: #fff;
+  border: 1px solid #d6cfc0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+figure img { width: 100%; height: 180px; object-fit: cover; display: block; }
+figcaption { padding: 8px 12px; color: var(--muted); font-size: 0.95rem; }
+
+.logo-row { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; margin-top: 20px; }
+
+.logo-row img {
+  height: 48px;
+  background: #fff;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+form { display: grid; gap: 12px; max-width: 520px; }
+
+label { display: grid; gap: 4px; font-weight: bold; }
+
+input, select {
+  padding: 10px;
+  border: 1px solid #aab2bd;
+  border-radius: 4px;
+  font: inherit;
+  font-weight: normal;
+}
+
+#formMessage { min-height: 1.6em; color: var(--teal); font-weight: bold; }
+
+footer {
+  background: var(--ink);
+  color: #fff;
+  padding: 28px 40px;
+}
+
+footer a { color: var(--gold); }
+
+.contact-links { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-top: 12px; }
+.contact-links img { vertical-align: middle; margin-right: 6px; }
+
+.map {
+  width: 100%;
+  height: 260px;
+  border: 0;
+  border-radius: 4px;
+  margin-top: 16px;
+}
+
+#backToTop {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: var(--teal);
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+#backToTop[hidden] { display: none; }
+
+@media (max-width: 600px) {
+  header { padding: 10px 16px; }
+  nav a { margin-left: 10px; }
+  .hero img { height: 300px; }
+  .hero-text { padding: 0 6%; }
+  .hero-text h1 { font-size: 1.8rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
