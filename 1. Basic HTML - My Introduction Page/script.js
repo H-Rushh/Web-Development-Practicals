@@ -1,5 +1,4 @@
-/* Harsh Kumar Sahu | introduction page
-   Theme switch, mobile menu, active section, header border, copy phone number. */
+
 
 (() => {
   const root = document.documentElement;
