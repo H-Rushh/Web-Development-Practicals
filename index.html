@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Student Registration Form</h1>
+    <p class="sub">Enter the details below to register.</p>
+    <form id="registrationForm">
+      <label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Enter full name" required>
+      <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="name@example.com" required>
+      <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+      <label for="dob">Date of birth</label><input id="dob" name="dob" type="date" required>
+      <fieldset><legend>Gender</legend>
+        <label class="inline"><input type="radio" name="gender" value="Male" required> Male</label>
+        <label class="inline"><input type="radio" name="gender" value="Female"> Female</label>
+        <label class="inline"><input type="radio" name="gender" value="Other"> Other</label>
+      </fieldset>
+      <label for="course">Course</label>
+      <select id="course" name="course" required><option value="">Select a course</option><option>B.Tech CSE</option><option>B.Tech AIML</option><option>B.Tech Data Science</option><option>BCA</option></select>
+      <button type="submit">Register</button>
+      <p id="message" role="status" aria-live="polite"></p>
+    </form>
+    <h2>Sample Student Records</h2>
+    <div class="table-wrap"><table><thead><tr><th>Name</th><th>Roll number</th><th>Course</th></tr></thead>
+      <tbody><tr><td>Aarav Sharma</td><td> CSE001 </td><td>B.Tech CSE</td></tr><tr><td>Priya Verma</td><td>CSE002</td><td>B.Tech AIML</td></tr><tr><td>Rahul Sahu</td><td>CSE003</td><td>B.Tech CSE</td></tr></tbody></table></div>
+    <p class="note">This is a front-end demonstration. It does not store or transmit registration data.</p>
+  </main>
+  <script src="script.js"></script>
+</body></html>
