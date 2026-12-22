@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Harsh Kumar Sahu, B.Tech Computer Science and Engineering student at Rungta International Skills University, Bhilai.">
+  <title>Harsh Kumar Sahu | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <span class="brand-avatar">
+          <img src="myself.jpeg" alt="Harsh Kumar Sahu" id="nav-avatar">
+        </span>
+        <span class="brand-name">HARSH</span>
+      </a>
+
+      <button class="nav-toggle ripple-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home" class="active">HOME</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#resume">EDUCATION</a></li>
+          <li><a href="#skills">SKILLS</a></li>
+          <li><a href="#projects">PROJECTS</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+        <button class="btn-nav ripple-btn" type="button" onclick="toggleHelloToast()">SAY HELLO</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">WELCOME TO MY WORLD</p>
+          <h1>Hi, I'm <span class="accent">Harsh Kumar Sahu</span></h1>
+          <h2 class="typing-line">
+            <span class="accent">a</span> <span id="typed-role">B.Tech CSE Student.</span><span class="cursor" aria-hidden="true">|</span>
+          </h2>
+          <p class="intro">
+            First-year, first-semester Computer Science and Engineering student at Rungta International Skills
+            University (RISU), Bhilai. I enjoy building practical web applications and Python solutions, turning
+            ideas into clean, functional code, and exploring how technology solves real-world problems.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-neo btn-accent ripple-btn" href="#projects">VIEW PROJECTS</a>
+            <button class="btn-neo ripple-btn" type="button" onclick="toggleHelloToast()">SAY HELLO</button>
+          </div>
+
+          <div class="hero-bottom">
+            <div class="icon-group">
+              <span class="group-label">FIND WITH ME</span>
+              <div class="icon-row">
+                <a class="icon-tile ripple-btn" href="https://www.linkedin.com/in/harsh-kumar-673203382" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a class="icon-tile ripple-btn" href="https://github.com/H-Rushh" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </a>
+                <button class="icon-tile ripple-btn" type="button" onclick="toggleHelloToast()" aria-label="Say Hello" title="Say Hello">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="icon-group">
+              <span class="group-label">BEST SKILL ON</span>
+              <div class="icon-row">
+                <button class="icon-tile skill-badge ripple-btn" type="button" onclick="focusSkill('skill-prog')" title="Python & JavaScript">
+                  <span class="badge-py">Py</span>
+                </button>
+                <button class="icon-tile skill-badge ripple-btn" type="button" onclick="focusSkill('skill-web')" title="HTML5, CSS3 & Bootstrap">
+                  <span class="badge-web">&lt;/&gt;</span>
+                </button>
+                <button class="icon-tile skill-badge ripple-btn" type="button" onclick="focusSkill('skill-core')" title="Algorithms & BFS">
+                  <span class="badge-algo">BFS</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <figure class="hero-card ripple-btn" onclick="pulseCard(this)">
+            <img src="myself.jpeg" alt="Portrait of Harsh Kumar Sahu" width="480" height="600" id="hero-photo-img">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <div class="container">
+        <p class="section-subtitle">INTRODUCTION</p>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-grid">
+          <div class="neo-card about-card ripple-btn" onclick="pulseCard(this)">
+            <h3>Who I Am</h3>
+            <p>
+              I am a first-year, first-semester B.Tech Computer Science and Engineering (Core) student at Rungta
+              International Skills University. I am building a strong foundation in Python, web development with HTML,
+              CSS and JavaScript, algorithms, and problem-solving.
+            </p>
+            <p>
+              I take part in hackathons, competitive programming, and cybersecurity Capture The Flag (CTF) challenges.
+              My goal is to become a skilled software engineer and contribute to innovative technology solutions.
+            </p>
+          </div>
+
+          <div class="neo-card about-card ripple-btn" onclick="pulseCard(this)">
+            <h3>Highlights &amp; Activities</h3>
+            <ul class="feature-list">
+              <li>TCS CodeVita Season 14, registered participant</li>
+              <li>RUVERSE TechFest 2026, Blindfold UI Design Battle participant</li>
+              <li>Cybersecurity CTF, solved browser inspection and Python image-decoding challenges</li>
+              <li>Smart India Hackathon 2026 concept contributor (Bio-Hydro-AI)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="section reveal">
+      <div class="container">
+        <p class="section-subtitle">MY JOURNEY</p>
+        <h2 class="section-title">Education &amp; Credentials</h2>
+
+        <div class="tab-bar" role="tablist" aria-label="Resume sections">
+          <button class="tab-btn active ripple-btn" type="button" role="tab" aria-selected="true" onclick="openTab(event, 'tab-education')">Education</button>
+          <button class="tab-btn ripple-btn" type="button" role="tab" aria-selected="false" onclick="openTab(event, 'tab-certs')">Certifications</button>
+          <button class="tab-btn ripple-btn" type="button" role="tab" aria-selected="false" onclick="openTab(event, 'tab-activities')">Activities</button>
+        </div>
+
+        <div id="tab-education" class="tab-panel active">
+          <div class="timeline-grid">
+            <article class="neo-card timeline-card ripple-btn" onclick="pulseCard(this)">
+              <span class="pill">2026 - Present</span>
+              <h3>B.Tech in Computer Science and Engineering (Core)</h3>
+              <p class="card-meta">Rungta International Skills University (RISU), Bhilai</p>
+              <p>First year, first semester student focusing on programming fundamentals, web technologies, and algorithmic problem-solving.</p>
+            </article>
+          </div>
+        </div>
+
+        <div id="tab-certs" class="tab-panel">
+          <div class="timeline-grid">
+            <article class="neo-card timeline-card ripple-btn" onclick="pulseCard(this)">
+              <span class="pill">November 2026</span>
+              <h3>Crash Course on Python</h3>
+              <p class="card-meta">Completed Certification</p>
+              <p>Covered core Python syntax, data structures, scripting, and problem-solving workflows.</p>
+            </article>
+            <article class="neo-card timeline-card ripple-btn" onclick="pulseCard(this)">
+              <span class="pill">October 2026</span>
+              <h3>IBM HTML Certification</h3>
+              <p class="card-meta">IBM Skills / Completed Certification</p>
+              <p>Focused on semantic HTML5 markup, accessible forms, and structured web page architecture.</p>
+            </article>
+          </div>
+        </div>
+
+        <div id="tab-activities" class="tab-panel">
+          <div class="timeline-grid">
+            <article class="neo-card timeline-card ripple-btn" onclick="pulseCard(this)">
+              <span class="pill">Competitive Coding</span>
+              <h3>TCS CodeVita Season 14</h3>
+              <p class="card-meta">Registered Participant</p>
+              <p>Practicing algorithmic problem-solving and time-efficient code implementation.</p>
+            </article>
+            <article class="neo-card timeline-card ripple-btn" onclick="pulseCard(this)">
+              <span class="pill">TechFest 2026</span>
+              <h3>RUVERSE Blindfold UI Design Battle</h3>
+              <p class="card-meta">Individual Participant</p>
+              <p>Tested clean HTML and CSS layout intuition under live competition constraints.</p>
+            </article>
+            <article class="neo-card timeline-card ripple-btn" onclick="pulseCard(this)">
+              <span class="pill">Security</span>
+              <h3>Cybersecurity CTF</h3>
+              <p class="card-meta">Challenge Solver</p>
+              <p>Solved browser inspection and Python image-decoding challenges.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <p class="section-subtitle">CAPABILITIES</p>
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-hint">Click any skill card to highlight it.</p>
+
+        <div class="skills-grid">
+          <article id="skill-prog" class="neo-card skill-card ripple-btn" onclick="toggleSkillCard(this)">
+            <div class="skill-top">
+              <h3>Programming Languages</h3>
+              <span class="skill-tag">Core</span>
+            </div>
+            <p class="skill-items">Python, JavaScript</p>
+            <div class="skill-bar"><span style="width: 82%"></span></div>
+          </article>
+
+          <article id="skill-web" class="neo-card skill-card ripple-btn" onclick="toggleSkillCard(this)">
+            <div class="skill-top">
+              <h3>Web Development</h3>
+              <span class="skill-tag">Frontend</span>
+            </div>
+            <p class="skill-items">HTML5, CSS3, Bootstrap</p>
+            <div class="skill-bar"><span style="width: 86%"></span></div>
+          </article>
+
+          <article id="skill-data" class="neo-card skill-card ripple-btn" onclick="toggleSkillCard(this)">
+            <div class="skill-top">
+              <h3>Data &amp; Libraries</h3>
+              <span class="skill-tag">Python</span>
+            </div>
+            <p class="skill-items">NumPy (basics)</p>
+            <div class="skill-bar"><span style="width: 65%"></span></div>
+          </article>
+
+          <article id="skill-core" class="neo-card skill-card ripple-btn" onclick="toggleSkillCard(this)">
+            <div class="skill-top">
+              <h3>Core Concepts</h3>
+              <span class="skill-tag">CS</span>
+            </div>
+            <p class="skill-items">Algorithms, flowcharts, Breadth-First Search (BFS), DOM manipulation, responsive layouts</p>
+            <div class="skill-bar"><span style="width: 78%"></span></div>
+          </article>
+
+          <article id="skill-tools" class="neo-card skill-card ripple-btn" onclick="toggleSkillCard(this)">
+            <div class="skill-top">
+              <h3>Tools &amp; Platforms</h3>
+              <span class="skill-tag">Workflow</span>
+            </div>
+            <p class="skill-items">GitHub, VS Code</p>
+            <div class="skill-bar"><span style="width: 85%"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <p class="section-subtitle">VISIT MY PORTFOLIO</p>
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-hint">Click any project card to view full details.</p>
+
+        <div class="projects-grid">
+          <article class="neo-card project-card ripple-btn" onclick="openProjectModal('bio-hydro-ai')">
+            <div class="project-header">
+              <span class="project-category">SIH 2026 CONCEPT</span>
+              <span class="project-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+            <h3>Bio-Hydro-AI</h3>
+            <p>A solar-powered IoT system with Random Forest water-quality monitoring and purification for rural and mining-affected areas.</p>
+            <span class="card-cta">Click for details</span>
+          </article>
+
+          <article class="neo-card project-card ripple-btn" onclick="openProjectModal('bus-route')">
+            <div class="project-header">
+              <span class="project-category">PYTHON PROJECT</span>
+              <span class="project-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+            <h3>Bus Route Management System</h3>
+            <p>Implemented Breadth-First Search (BFS) in Python to compute optimal routes, stops, total distance, and fare.</p>
+            <span class="card-cta">Click for details</span>
+          </article>
+
+          <article class="neo-card project-card ripple-btn" onclick="openProjectModal('portfolio')">
+            <div class="project-header">
+              <span class="project-category">HTML / CSS / JS</span>
+              <span class="project-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+            <h3>Personal Portfolio Website</h3>
+            <p>Responsive neumorphic portfolio with animated onclick interactions, modular HTML, CSS, and JavaScript files.</p>
+            <span class="card-cta">Click for details</span>
+          </article>
+
+          <article class="neo-card project-card ripple-btn" onclick="openProjectModal('quiz')">
+            <div class="project-header">
+              <span class="project-category">GOOGLE FORMS</span>
+              <span class="project-arrow" aria-hidden="true">&#8599;</span>
+            </div>
+            <h3>Data Science &amp; Programming Quiz</h3>
+            <p>A two-step automated quiz collecting respondent details, asking programming questions, and running BODMAS logic checks.</p>
+            <span class="card-cta">Click for details</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <p class="section-subtitle">CONTACT</p>
+        <h2 class="section-title">Contact With Me</h2>
+
+        <div class="contact-grid">
+          <div class="neo-card contact-card">
+            <h3>Let's Connect</h3>
+            <p>Want to talk about a project, a hackathon team, or a programming problem? Reach out through any of these links.</p>
+
+            <div class="contact-items">
+              <a class="contact-row ripple-btn" href="https://www.linkedin.com/in/harsh-kumar-673203382" target="_blank" rel="noopener noreferrer">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/harsh-kumar-673203382</span>
+              </a>
+
+              <a class="contact-row ripple-btn" href="https://github.com/H-Rushh" target="_blank" rel="noopener noreferrer">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/H-Rushh</span>
+              </a>
+
+              <div class="contact-row ripple-btn" onclick="copyText('Bhilai, Chhattisgarh, India', this)">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Bhilai, Chhattisgarh, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Harsh Kumar Sahu. Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <div id="hello-toast" class="hello-toast" role="status" aria-live="polite" hidden>
+    <div class="toast-content">
+      <strong>Hi there!</strong>
+      <p>Thanks for visiting my portfolio. Let's connect on LinkedIn or GitHub!</p>
+    </div>
+    <button class="toast-close ripple-btn" type="button" onclick="closeHelloToast()" aria-label="Close message">&times;</button>
+  </div>
+
+  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden onclick="backdropCloseModal(event)">
+    <div class="modal-card">
+      <button class="modal-close ripple-btn" type="button" onclick="closeProjectModal()" aria-label="Close modal">&times;</button>
+      <span id="modal-category" class="project-category"></span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <div id="modal-tags" class="modal-tags"></div>
+      <div class="modal-actions">
+        <a id="modal-link" class="btn-neo btn-accent ripple-btn" href="https://github.com/H-Rushh" target="_blank" rel="noopener noreferrer">VIEW ON GITHUB</a>
+        <button class="btn-neo ripple-btn" type="button" onclick="closeProjectModal()">CLOSE</button>
+      </div>
+    </div>
+  </div>
+
+  <button id="back-to-top" class="back-to-top ripple-btn" type="button" onclick="scrollToTop()" aria-label="Back to top" hidden>&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
